@@ -1,8 +1,8 @@
 # EchoSphere 💬
 
 > A production-ready, end-to-end encrypted real-time chat application.
+<img width="2557" height="1303" alt="Screenshot 2026-05-11 223746" src="https://github.com/user-attachments/assets/7cf8bbd8-06ef-4f44-96b6-1af4df38deee" />
 
-[![CI/CD](https://github.com/yourusername/echosphere/actions/workflows/deploy.yml/badge.svg)](https://github.com/yourusername/echosphere/actions)
 
 ## Features
 
@@ -165,6 +165,8 @@ VITE_SOCKET_URL=http://localhost:5000
 | POST | /api/privacy/report | Report user |
 | DELETE | /api/privacy/account | Delete account (30-day grace) |
 | GET | /api/privacy/export | Export data (JSON download) |
+<img width="2559" height="1313" alt="Screenshot 2026-05-11 223831" src="https://github.com/user-attachments/assets/8dd1b56d-4db0-40e3-8d82-f6c25bffdc94" />
+
 
 ### Socket.IO Events
 | Event | Direction | Description |
@@ -180,6 +182,14 @@ VITE_SOCKET_URL=http://localhost:5000
 | heartbeat | Client→Server | Keep presence alive |
 
 ---
+<img width="2558" height="1315" alt="Screenshot 2026-05-11 223853" src="https://github.com/user-attachments/assets/934a9978-0631-4f84-b6c9-d2843c0d684f" />
+
+<img width="2553" height="1315" alt="Screenshot 2026-05-11 223109" src="https://github.com/user-attachments/assets/cf2ee3d3-f184-4c2d-999d-b9d500463955" />
+<img width="2082" height="962" alt="Screenshot 2026-05-11 223350" src="https://github.com/user-attachments/assets/64582630-4e9b-4fad-87fb-e5ce8aa07a6f" />
+<img width="2548" height="1323" alt="Screenshot 2026-05-11 223148" src="https://github.com/user-attachments/assets/735aff27-984c-454b-8074-7da4830ffb62" />
+<img width="2559" height="1326" alt="Screenshot 2026-05-11 223240" src="https://github.com/user-attachments/assets/c57d47c0-7ee5-439a-876c-65fe42954a45" />
+
+
 
 ## Deployment
 
